@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="relic_limiter"
+version="1.3.0"
+displayName="Relic Limiter"
+authors="Omar"
+displayTest="IGNORE_ALL_VERSION"
+description='''
+Makes chosen weapons one-per-world. The first copy of a relic that exists in a world
+claims it, and after that its Relic Brass Workbench recipe is switched off for that world.
+'''
+
+[[dependencies.relic_limiter]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.relic_limiter]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.relic_limiter]]
+    modId="arcanevortex"
+    mandatory=false
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="BOTH"
